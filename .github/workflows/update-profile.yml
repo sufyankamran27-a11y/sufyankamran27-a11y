@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: main
 
@@ -32,9 +32,47 @@ jobs:
             assets/github-snake.svg
             assets/github-snake-dark.svg?palette=github-dark
 
+      - name: Build static contribution graph
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          import xml.etree.ElementTree as ET
+
+          ns = "{http://www.w3.org/2000/svg}"
+          root = ET.parse("assets/github-snake.svg").getroot()
+          style = root.find(ns + "style")
+          if style is None or not style.text:
+              raise SystemExit("Snake SVG has no palette")
+          levels = dict(re.findall(r"\.c\.(c[0-9a-z]+)\{fill:var\(--c([0-4])\)", style.text))
+          colors = ["#64748b", "#c4b5fd", "#a78bfa", "#7c3aed", "#06b6d4"]
+          graph = ET.Element("svg", {
+              "xmlns": "http://www.w3.org/2000/svg",
+              "viewBox": "-2 -2 850 114", "width": "850", "height": "114",
+              "role": "img", "aria-label": "GitHub contribution graph"
+          })
+          count = 0
+          for rect in root.findall(ns + "rect"):
+              classes = rect.get("class", "").split()
+              if "c" not in classes:
+                  continue
+              level = next((levels[c] for c in classes if c in levels), "0")
+              attrs = {k: rect.get(k, default) for k, default in (
+                  ("x", "0"), ("y", "0"), ("rx", "2"), ("ry", "2")
+              )}
+              attrs.update(width="12", height="12", fill=colors[int(level)])
+              if level == "0":
+                  attrs["opacity"] = ".35"
+              ET.SubElement(graph, "rect", attrs)
+              count += 1
+          if count < 350:
+              raise SystemExit(f"Unexpected contribution cell count: {count}")
+          ET.ElementTree(graph).write("assets/contribution-graph.svg", encoding="utf-8", xml_declaration=False)
+          PY
+
       - name: Commit changed SVGs
         run: |
-          git add -- assets/github-snake.svg assets/github-snake-dark.svg
+          git add -- assets/github-snake.svg assets/github-snake-dark.svg assets/contribution-graph.svg
           if git diff --cached --quiet; then
             echo "Snake SVGs are unchanged."
             exit 0
