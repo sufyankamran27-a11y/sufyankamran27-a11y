@@ -1,0 +1,29 @@
+<svg
+        width="854"
+        height="200"
+        viewBox="0 0 854 200"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <style>
+      .text {   font-size: 44px;   font-weight: 700;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } .desc {   font-size: 18px;   font-weight: 500;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } 
+      .text, .desc {   animation: fadeIn 1.2s ease-in-out forwards;  } @keyframes fadeIn {   from {     opacity: 0;   }   to {     opacity: 1;   }  } 
+    </style>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 854 200"
+        >
+          <defs>
+              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#0F172A"/><stop offset="50%" stop-color="#312E81"/><stop offset="100%" stop-color="#0E7490"/>
+              </linearGradient>
+            </defs>
+          <path fill="url(#linear)"  fill-opacity="1" d="m 0 0 l 0 200 l 854 0 l 0 -200 z"></path>
+        </svg>
+         <text text-anchor="middle" dominant-baseline="middle" x="50%" y="42%" class="text" style="fill:#ffffff;" stroke="#none" stroke-width="1" >Sufyan Kamran</text>
+        <text text-anchor="middle" dominant-baseline="middle" x="50%" y="67%" class="desc" style="fill:#ffffff;">Full Stack | Blockchain Developer</text>
+      <g fill="none" stroke="#67e8f9" stroke-opacity=".28" stroke-width="1">
+<path d="M0 34 H92 L124 66 H168 M0 52 H70 L105 87 H143 M0 149 H75 L112 112 H155"/>
+<path d="M854 34 H762 L730 66 H686 M854 52 H784 L749 87 H711 M854 149 H779 L742 112 H699"/>
+</g>
+<path d="M0 196 H854" stroke="#a78bfa" stroke-width="3" stroke-dasharray="110 744" opacity=".8"><animate attributeName="stroke-dashoffset" from="854" to="0" dur="8s" repeatCount="indefinite"/></path>
+</svg>
