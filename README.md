@@ -1,8 +1,14 @@
-# Hi, I'm Sufyan Kamran 👋
+<div align="center">
 
-**Full Stack Web Developer | MERN Stack Developer | Blockchain Developer**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:7c3aed,100:06b6d4&height=200&section=header&text=Sufyan%20Kamran&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20%26%20Blockchain%20Developer&descAlignY=58&descSize=17" width="100%" alt="Sufyan Kamran — Full Stack & Blockchain Developer" />
 
-I'm passionate about building modern web applications and exploring blockchain technology. I enjoy turning ideas into real-world projects and continuously improving my development skills.
+<img src="https://readme-typing-svg.demolab.com/?lines=Full+Stack+Web+Developer;MERN+Stack+Developer;Blockchain+Developer;Solidity+Smart+Contract+Developer&font=Fira+Code&size=20&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=480&height=45" alt="Full Stack, MERN, Blockchain and Solidity Smart Contract Developer" />
+
+[![Profile views](https://komarev.com/ghpvc/?username=sufyankamran27-a11y&label=Profile%20views&color=7c3aed&style=flat)](https://github.com/sufyankamran27-a11y)
+
+</div>
+
+<img src="./assets/section-divider.svg" width="100%" height="8" alt="" />
 
 ## About Me
 
@@ -11,6 +17,10 @@ I'm passionate about building modern web applications and exploring blockchain t
 - 💻 Interested in Web Development and Web3.
 - 🎯 Goal: Become a skilled Software Engineer.
 - ⚡ Love building practical projects and learning new technologies.
+
+I'm passionate about building modern web applications and exploring blockchain technology. I enjoy turning ideas into real-world projects and continuously improving my development skills.
+
+<img src="./assets/section-divider.svg" width="100%" height="8" alt="" />
 
 ## Tech Stack
 
@@ -30,7 +40,9 @@ I'm passionate about building modern web applications and exploring blockchain t
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logoColor=white&logo=git) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logoColor=white&logo=github) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logoColor=white&logo=visualstudiocode) ![Cursor](https://img.shields.io/badge/Cursor-222222?style=flat&logoColor=white) ![Foundry](https://img.shields.io/badge/Foundry-D97706?style=flat&logoColor=white)
 
-## Featured Projects
+<img src="./assets/section-divider.svg" width="100%" height="8" alt="" />
+
+## Featured Blockchain Projects
 
 | Project | Technologies |
 | --- | --- |
@@ -44,24 +56,34 @@ I'm passionate about building modern web applications and exploring blockchain t
 | [ERC20 Token](https://github.com/sufyankamran27-a11y/ERC20-Token-Assignment) | Solidity · Foundry |
 | [ERC721 NFT](https://github.com/sufyankamran27-a11y/ERC721-NFT-Assignment) | Solidity · Foundry |
 
+<img src="./assets/section-divider.svg" width="100%" height="8" alt="" />
+
 ## GitHub Statistics
 
-### Profile Stats
+<div align="center">
 
-![GitHub profile stats](https://github-readme-stats.vercel.app/api?username=sufyankamran27-a11y&show_icons=true&theme=tokyonight)
+<img src="https://github-readme-stats.vercel.app/api?username=sufyankamran27-a11y&show_icons=true&theme=tokyonight" width="480" alt="GitHub profile stats" />
 
-### Streak Stats
+<img src="https://streak-stats.demolab.com/?user=sufyankamran27-a11y&theme=tokyonight" width="480" alt="GitHub contribution streak" />
 
-![GitHub streak stats](https://streak-stats.demolab.com/?user=sufyankamran27-a11y&theme=tokyonight)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sufyankamran27-a11y&layout=compact&theme=tokyonight" width="400" alt="Most used languages" />
 
-### Most Used Languages
+</div>
 
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sufyankamran27-a11y&layout=compact&theme=tokyonight)
+## Contribution Graph
 
-### Contribution Activity
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sufyankamran27-a11y&theme=tokyo-night" width="100%" alt="GitHub contribution activity graph" />
 
-![GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=sufyankamran27-a11y&theme=tokyo-night)
+## Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+  <img src="./assets/github-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
+</picture>
+
+<img src="./assets/section-divider.svg" width="100%" height="8" alt="" />
 
 ## Connect With Me
 
-[GitHub](https://github.com/sufyankamran27-a11y)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/sufyankamran27-a11y)
+
