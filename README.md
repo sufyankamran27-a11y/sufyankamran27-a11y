@@ -1,48 +1,28 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/welcome.svg" width="100%" alt="Sufyan Kamran — Full Stack and Blockchain Developer" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:7c3aed,100:06b6d4&height=200&section=header&text=Sufyan%20Kamran&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20%26%20Blockchain%20Developer&descAlignY=58&descSize=17" width="100%" alt="Sufyan Kamran — Full Stack & Blockchain Developer" />
+<p align="center">
+  <img src="./assets/typing.svg" width="520" alt="Hi, I'm Sufyan Kamran. Full Stack Web Developer. MERN Stack Developer. Blockchain Developer. Solidity Smart Contract Developer." />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Full+Stack+Web+Developer;MERN+Stack+Developer;Blockchain+Developer;Solidity+Smart+Contract+Developer&font=Fira+Code&size=20&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=480&height=45" alt="Full Stack, MERN, Blockchain and Solidity Smart Contract Developer" />
+# Hi, I'm Sufyan Kamran 👋
 
-[![Profile views](https://komarev.com/ghpvc/?username=sufyankamran27-a11y&label=Profile%20views&color=7c3aed&style=flat)](https://github.com/sufyankamran27-a11y)
+**Full Stack Web Developer · MERN Stack Developer · Blockchain Developer**
 
-</div>
-
-<img src="./assets/section-divider.svg" width="100%" height="8" alt="" />
-
-## About Me
-
-- 🔭 Currently working on Full Stack and Blockchain projects.
-- 🌱 Learning advanced React, Node.js, Solidity and Smart Contracts.
-- 💻 Interested in Web Development and Web3.
-- 🎯 Goal: Become a skilled Software Engineer.
-- ⚡ Love building practical projects and learning new technologies.
-
-I'm passionate about building modern web applications and exploring blockchain technology. I enjoy turning ideas into real-world projects and continuously improving my development skills.
+I build modern web applications and explore Ethereum smart contracts. My work spans React interfaces, Node.js APIs, and Solidity projects built with Foundry. I enjoy turning ideas into practical projects and improving my development skills.
 
 <img src="./assets/section-divider.svg" width="100%" height="8" alt="" />
 
 ## Tech Stack
 
-### Frontend
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logoColor=white&logo=html5) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logoColor=white&logo=css3) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logoColor=black&logo=javascript) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logoColor=white&logo=typescript) ![React.js](https://img.shields.io/badge/React.js-61DAFB?style=flat&logoColor=black&logo=react) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logoColor=white&logo=tailwindcss)
-
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logoColor=white&logo=nodedotjs) ![Express.js](https://img.shields.io/badge/Express.js-222222?style=flat&logoColor=white&logo=express) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logoColor=white&logo=mongodb) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logoColor=white&logo=postgresql) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logoColor=black&logo=firebase) ![REST APIs](https://img.shields.io/badge/REST_APIs-2563EB?style=flat&logoColor=white)
-
-### Blockchain
-
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logoColor=white&logo=solidity) ![Foundry](https://img.shields.io/badge/Foundry-D97706?style=flat&logoColor=white) ![Smart Contracts](https://img.shields.io/badge/Smart_Contracts-7C3AED?style=flat&logoColor=white) ![Ethereum](https://img.shields.io/badge/Ethereum-627EEA?style=flat&logoColor=white&logo=ethereum) ![EIP-712](https://img.shields.io/badge/EIP-712-7C3AED?style=flat&logoColor=white) ![EIP-191](https://img.shields.io/badge/EIP-191-7C3AED?style=flat&logoColor=white) ![Chainlink CCIP](https://img.shields.io/badge/Chainlink_CCIP-375BD2?style=flat&logoColor=white&logo=chainlink) ![UUPS Proxy](https://img.shields.io/badge/UUPS_Proxy-7C3AED?style=flat&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logoColor=white&logo=git) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logoColor=white&logo=github) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logoColor=white&logo=visualstudiocode) ![Cursor](https://img.shields.io/badge/Cursor-222222?style=flat&logoColor=white) ![Foundry](https://img.shields.io/badge/Foundry-D97706?style=flat&logoColor=white)
+<img src="./assets/tech-stack.svg" width="420" alt="Frontend: React, JavaScript, TypeScript, Tailwind CSS. Backend: Node.js, Express, MongoDB, PostgreSQL. Blockchain: Solidity, Foundry, Ethereum, Chainlink. Tools: Git, GitHub." />
 
 <img src="./assets/section-divider.svg" width="100%" height="8" alt="" />
 
-## Featured Blockchain Projects
+## Featured Projects
+
+### Blockchain
 
 | Project | Technologies |
 | --- | --- |
@@ -56,25 +36,34 @@ I'm passionate about building modern web applications and exploring blockchain t
 | [ERC20 Token](https://github.com/sufyankamran27-a11y/ERC20-Token-Assignment) | Solidity · Foundry |
 | [ERC721 NFT](https://github.com/sufyankamran27-a11y/ERC721-NFT-Assignment) | Solidity · Foundry |
 
+### Web & MERN
+
+| Project | Technologies |
+| --- | --- |
+| [E-commerce Backend API](https://github.com/sufyankamran27-a11y/E-commerce-Backend-api) | Node.js · Express · MongoDB |
+| [Saylani Hackathon Backend](https://github.com/sufyankamran27-a11y/Saylani-HackaThon-Backend) | Node.js · Express · MongoDB |
+| [React Task Manager](https://github.com/sufyankamran27-a11y/react-task-manager) | React · Vite |
+| [React Firebase Todo](https://github.com/sufyankamran27-a11y/react-firebase-todo-app1) | React · Firebase |
+
 <img src="./assets/section-divider.svg" width="100%" height="8" alt="" />
 
-## GitHub Statistics
+## GitHub Dashboard
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sufyankamran27-a11y&amp;show_icons=true&amp;theme=tokyonight" width="460" alt="GitHub profile statistics" />
+  <img src="https://streak-stats.demolab.com/?user=sufyankamran27-a11y&amp;theme=tokyonight" width="460" alt="GitHub contribution streak" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=sufyankamran27-a11y&show_icons=true&theme=tokyonight" width="480" alt="GitHub profile stats" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sufyankamran27-a11y&amp;layout=compact&amp;theme=tokyonight" width="400" alt="Most used languages in public repositories" />
+  <a href="https://github.com/sufyankamran27-a11y"><img src="https://komarev.com/ghpvc/?username=sufyankamran27-a11y&amp;label=Profile%20views&amp;color=7c3aed&amp;style=flat" alt="Profile views" /></a>
+</p>
 
-<img src="https://streak-stats.demolab.com/?user=sufyankamran27-a11y&theme=tokyonight" width="480" alt="GitHub contribution streak" />
+### Contribution Graph
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sufyankamran27-a11y&layout=compact&theme=tokyonight" width="400" alt="Most used languages" />
+![GitHub contribution graph](./assets/contribution-graph.svg)
 
-</div>
-
-## Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sufyankamran27-a11y&theme=tokyo-night" width="100%" alt="GitHub contribution activity graph" />
-
-## Contribution Snake
+### Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
@@ -87,3 +76,4 @@ I'm passionate about building modern web applications and exploring blockchain t
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/sufyankamran27-a11y)
 
+<sub>Banner and typing artwork generated with Capsule Render and Readme Typing SVG. Technology badges use Shields.io. Contribution graphics are refreshed by GitHub Actions.</sub>
